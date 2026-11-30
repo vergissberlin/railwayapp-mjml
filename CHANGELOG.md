@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.8](https://github.com/vergissberlin/railwayapp-mjml/compare/railwayapp-mjml-v1.1.7...railwayapp-mjml-v1.1.8) (2026-11-30)
+
+
+### Chores
+
+* **deps:** bump glob ([#45](https://github.com/vergissberlin/railwayapp-mjml/issues/45)) ([f6d49c5](https://github.com/vergissberlin/railwayapp-mjml/commit/f6d49c5d7740902f35bc39835add6ea03cd5ca59))
+
 ## [1.1.7](https://github.com/vergissberlin/railwayapp-mjml/compare/railwayapp-mjml-v1.1.6...railwayapp-mjml-v1.1.7) (2026-11-30)
 
 
