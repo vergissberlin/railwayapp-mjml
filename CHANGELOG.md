@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.9](https://github.com/vergissberlin/railwayapp-mjml/compare/railwayapp-mjml-v1.1.8...railwayapp-mjml-v1.1.9) (2026-12-07)
+
+
+### Chores
+
+* **deps:** update pnpm to v12.26.0 ([#47](https://github.com/vergissberlin/railwayapp-mjml/issues/47)) ([d6d868b](https://github.com/vergissberlin/railwayapp-mjml/commit/d6d868bc5a479f5fb17da9ee7be9cbfcb554087a))
+
 ## [1.1.8](https://github.com/vergissberlin/railwayapp-mjml/compare/railwayapp-mjml-v1.1.7...railwayapp-mjml-v1.1.8) (2026-11-30)
 
 
