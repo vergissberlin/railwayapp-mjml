@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.10](https://github.com/vergissberlin/railwayapp-mjml/compare/railwayapp-mjml-v1.1.9...railwayapp-mjml-v1.1.10) (2026-12-14)
+
+
+### Chores
+
+* **deps:** update dependency express-rate-limit to v8.7.6 ([#50](https://github.com/vergissberlin/railwayapp-mjml/issues/50)) ([721a4e2](https://github.com/vergissberlin/railwayapp-mjml/commit/721a4e20b9dacee60dd1d535029552c0a5e1576e))
+* **deps:** update pnpm to v12.29.0 ([#49](https://github.com/vergissberlin/railwayapp-mjml/issues/49)) ([eb4d226](https://github.com/vergissberlin/railwayapp-mjml/commit/eb4d226ff9134497ced742a08d26d6ed63a95f12))
+
 ## [1.1.9](https://github.com/vergissberlin/railwayapp-mjml/compare/railwayapp-mjml-v1.1.8...railwayapp-mjml-v1.1.9) (2026-12-07)
 
 
