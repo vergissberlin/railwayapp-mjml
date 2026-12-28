@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.11](https://github.com/vergissberlin/railwayapp-mjml/compare/railwayapp-mjml-v1.1.10...railwayapp-mjml-v1.1.11) (2026-12-28)
+
+
+### Chores
+
+* **deps:** bump postcss-selector-parser ([#53](https://github.com/vergissberlin/railwayapp-mjml/issues/53)) ([fa7aae4](https://github.com/vergissberlin/railwayapp-mjml/commit/fa7aae414d3bddf34943cb55ac08da494091e089))
+* **deps:** update pnpm to v12.31.0 ([#52](https://github.com/vergissberlin/railwayapp-mjml/issues/52)) ([4cd6f8c](https://github.com/vergissberlin/railwayapp-mjml/commit/4cd6f8c5f07fc752b414d0854ec073f9c300cdf5))
+
 ## [1.1.10](https://github.com/vergissberlin/railwayapp-mjml/compare/railwayapp-mjml-v1.1.9...railwayapp-mjml-v1.1.10) (2026-12-14)
 
 
